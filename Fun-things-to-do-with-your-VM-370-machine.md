@@ -254,7 +254,7 @@ Hercules can run without in [Shared Device Server](https://sdl-hercules-390.gith
 
 #### TCP/IP networking on VM370
 
-(is this even possible?)
+[TBA]
 
 ### Printing
 
